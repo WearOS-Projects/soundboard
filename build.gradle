@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' version '8.10.1' }
+android {
+    namespace 'com.abdul.wristboard'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.abdul.wristboard'
+        minSdk 28
+        targetSdk 35
+        versionCode 12
+        versionName '0.5.7'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
