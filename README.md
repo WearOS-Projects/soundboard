@@ -1,5 +1,7 @@
 # Soundboard
 
+![Soundboard icon](docs/icon.svg)
+
 Soundboard is a simple clip player for Wear OS. I wanted something that could
 play short sounds directly from the watch speaker without needing my phone.
 
