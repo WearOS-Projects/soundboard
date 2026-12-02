@@ -2,8 +2,17 @@
 
 ![Soundboard icon](docs/icon.svg)
 
-Soundboard is a simple clip player for Wear OS. I wanted something that could
-play short sounds directly from the watch speaker without needing my phone.
+> Play short clips directly from the watch speaker.
+
+I wanted a quick soundboard that did not need a phone companion, so I made this
+as a standalone Wear OS app. It is designed around a round screen and short,
+one-tap interactions.
+
+## Status
+
+Recording, local audio import, playback, bezel scrolling and Myinstants search
+are implemented. Audio playback still depends on what the watch media system can
+decode.
 
 ## What it does
 
@@ -18,6 +27,12 @@ The layout is a two-column grid with the bright red buttons inspired by
 Myinstants. Files stay on the watch; the app does not open an upload server.
 Files copied with WearFiles can be found in `Download/Received`.
 
+## Requirements
+
+- Wear OS watch running Android API 28 or newer
+- Microphone permission for recording
+- Audio permission for importing files on newer Android versions
+
 ## Install it
 
 Download `Soundboard-debug` from the Actions tab and install it while Wireless
@@ -27,8 +42,21 @@ debugging is enabled:
 adb install -r app-debug.apk
 ```
 
-To build locally, run `gradlew.bat assembleDebug` with Android Studio's JDK and
-Android SDK installed.
+## Build it yourself
 
-This was built on a Galaxy Watch Ultra. Audio support depends on what the watch
-media system can decode, so an unusual file format may still refuse to play.
+```text
+gradlew.bat assembleDebug
+```
+
+The generated APK is in `build/outputs/apk/debug/`.
+
+## Notes
+
+Files copied with WearFiles can be found in `Download/Received`. The app keeps
+files on the watch and does not open an upload server. An unusual audio format
+may still refuse to play if the watch decoder does not support it.
+
+## License
+
+No separate license has been added yet. If you want to reuse the code, ask
+first.
